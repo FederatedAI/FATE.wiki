@@ -21,8 +21,8 @@ A: 因为Guest是数据应用方，在纵向模型的建模中往往是有y的�
 4. **Q: 整个建模任务的流程大概是怎么样的呢?**  
 A: guest如果和arbiter部署在一起就是他们俩一样的，纵向算法常常是和host放在一起的
 双方建模的任务，其实都是guest端发起的。但是发起任务之前要求双方都要把自己的数据上传，同时在启动任务的脚本里要指定上传的table name和namespace。
-所以对于min_test，流程是先让host上传数据，获取到table和namespace，然后在guest端输入进来，guest会进行 1. 上传自己的数据
-2. 把自己的数据和host的数据的table和namespace都填进配置里面 3. 发起建模任务所以其实后台双方都是上传了数据的
+所以对于min_test，流程是先让host上传数据，获取到table和namespace，然后在guest端输入进来，guest会进行 (1)上传自己的数据
+(2) 把自己的数据和host的数据的table和namespace都填进配置里面 (3)发起建模任务所以其实后台双方都是上传了数据的
 
 5. **Q: 如何对建好的模型做离线预测?** 
 A: 在训练好模型以后，记录下model version和model id(可以在提交任务的runtime_conf下面找到，或者根据fate flow接口按照jobid查询到)，然后在example下，有一个样例的predict配置，将两项内容填进去，同时配好多方信息，再启动任务即可。
