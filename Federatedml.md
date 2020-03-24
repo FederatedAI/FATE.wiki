@@ -23,9 +23,9 @@ A: 双方建模的任务，一般都是guest端发起的。但是发起任务之
 可以看min_test，流程是先让host上传数据，获取到table和namespace，然后在guest端输入进来，guest会进行 (1)上传自己的数据
 (2) 把自己的数据和host的数据的table和namespace都填进配置里面 (3)发起建模任务
 
-5. **Q: 如何对建好的模型做离线预测?** 
+5. **Q: 如何对建好的模型做离线预测? 离线预测也需要联邦吗？** 
 A: 在训练好模型以后，记录下model version和model id(可以在提交任务的runtime_conf下面找到，或者根据fate flow接口按照jobid查询到)，然后在example下，有一个样例的predict配置，将两项内容填进去，同时配好多方信息，再启动任务即可。
-具体流程可参考[文档](https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.0-examples#step3-start-your-predict-task).
+具体流程可参考[文档](https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.0-examples#step3-start-your-predict-task)。 在纵向场景下，离线预测也是需要各方参与的。而在横向场景下，各方可以使用得到的模型在本地预测。
 
 6. **Q: 现在哪些算法支持多个host建模了呢**  
 A: 目前交集(Intersect)，横向和纵向的逻辑回归(Homo/Hetero-LR)，纵向的线性回归(Hetero-LinR)、纵向SecureBoost,联邦特征分箱和联邦特征选择均已支持多个数据提供方(Host)参与建模。
@@ -112,5 +112,8 @@ A: 可以在guest那边，手动加一列X，X的取值很小，比如0.00001这
 
 30. **Q: 支持spark作为计算引擎的这个两点有介绍文档吗？**
 A: 请见https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.x-examples#use-spark
+
+31. **Q: 请问联邦学习纵向在预测的时候，一方数据欠缺能够预测吗？**  
+A: secureboost是可以支持的，当成缺失值。如果是HeteroLR，会看成特征值全0，这个可能会影响效果。
 
 
