@@ -6,7 +6,7 @@
 A: 欢迎参考此[文件](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/ae87385258d90b9e48377ed49d83d467b45d5776.pdf)
 
 1. **Q：请问现在NN模块下支持哪些算法呢？**  
-A: 欢迎参考此[文件](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/ae87385258d90b9e48377ed49d83d467b45d5776.pdf)
+A: 现在nn目录下已经提供了横向(homo)/纵向(hetero)的nn实现。除了全连接网络外，还支持卷积神经网络。
 
 2. **Q：请问现在NN模块下支持哪些算法呢？** 
 A: 现在nn目录下已经提供了横向(homo)/纵向(hetero)的nn实现。除了全连接网络外，还支持卷积神经网络。
