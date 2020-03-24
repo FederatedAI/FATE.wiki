@@ -104,13 +104,13 @@ A: 抛开加密部分，大体上训练流程是类似的，差异主要在：
 28. **Q: y值参与计算和传输的只有training环节吧？**  
 A: 不一定，特征工程里面也可能用到，在特征分箱里面，会将加密的label传给host
 
-29. **Q: 部署时arbiter可以和host放一起吗？arbiter可以和guest放一起吗？一定需要arbiter参与吗？**
-A: arbiter和host放一起是可以的。arbiter和guest放在一起，可能会造成模型和用户级别信息的泄漏，横向联邦场景中，有两种情况。 一种是明文模型存在中心点，那么预测阶段自己方已有模型，无需协作方。一种是FATE已实现的横向LR加密训练，那么预测阶段需要持有模型方arbiter进行协作。
+29. **Q: 部署时arbiter可以和host放一起吗？arbiter可以和guest放一起吗？一定需要arbiter参与吗？**  
+A:  arbiter和host放一起是可以的。arbiter和guest放在一起，可能会造成模型和用户级别信息的泄漏，横向联邦场景中，有两种情况。 一种是明文模型存在中心点，那么预测阶段自己方已有模型，无需协作方。一种是FATE已实现的横向LR加密训练，那么预测阶段需要持有模型方arbiter进行协作。
 
 30. **Q: guest方可以只有label没有数据吗？**
 A: 可以在guest那边，手动加一列X，X的取值很小，比如0.00001这样。
 
-31. **Q: 支持spark作为计算引擎的这个两点有介绍文档吗？**
+30. **Q: 支持spark作为计算引擎的这个两点有介绍文档吗？**
 A: 请见https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.x-examples#use-spark
 
 
