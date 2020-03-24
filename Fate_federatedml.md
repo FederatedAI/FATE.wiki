@@ -1,17 +1,14 @@
 1. **每个算法组件的参数列表应该去哪里查看？**  
-我们在github上有参数列表文件：
-https://github.com/FederatedAI/FATE/tree/master/federatedml/param
+我们在github上有参数列表[文件](https://github.com/FederatedAI/FATE/tree/master/federatedml/param).
 同时在example下各个算法中，也有例子的配置文件可供大家参考。
 后续会有专门的文档页面。
 
 2. **federatedml相关的文档都有哪些？**  
 我们在github的federatedml文件夹下有各个算法的列表，对应算法有链接连到具体算法的文档中。
-具体可以参考：
-https://github.com/FederatedAI/FATE/tree/master/federatedml
+具体可以参考此[文件夹](https://github.com/FederatedAI/FATE/tree/master/federatedml).
 
 3. **homo_lr或者hetero_lr的原理？**  
-请查看github上的算法介绍：
-https://github.com/FederatedAI/FATE/blob/master/federatedml/logistic_regression/README.md
+请查看github上的算法[介绍](https://github.com/FederatedAI/FATE/tree/master/federatedml/linear_model/logistic_regression/README.md).
 我们的官网上也有详细介绍。
 
 4. **Guest,Host, Arbiter分别是什么?**  
@@ -22,14 +19,13 @@ Guest表示数据应用方，Host是数据提供方，在纵向算法中，Guest
 
 6. **如何对建好的模型做离线预测?**  
 在训练好模型以后，记录下model version和model id(可以在提交任务的runtime_conf下面找到，或者根据fate flow接口按照jobid查询到)，然后在example下，有一个样例的predict配置，将两项内容填进去，同时配好多方信息，再启动任务即可。
-具体流程可参考文档:
-https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.0-examples#step3-start-your-predict-task
+具体流程可参考[文档](https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.x-examples#4-start-a-predict-task).
 
 7. **现在哪些算法支持多个host建模了呢**  
 目前交集(Intersect)，横向和纵向的逻辑回归(Homo/Hetero-LR)，纵向的线性回归(Hetero-LinR)、纵向SecureBoost,联邦特征分箱和联邦特征选择均已支持多个数据提供方(Host)参与建模。
 
 8. **多host的任务配置如何配**  
-各支持多host的模块均在https://github.com/FederatedAI/FATE/tree/master/examples 里提供多host配置样例。可以参考样例调整配置。
+各支持多host的模块均在[样例](https://github.com/FederatedAI/FATE/tree/master/examples)里提供多host配置样例。可以参考样例调整配置。
 
 9. **如何使用Spark模式**  
 	1. 首先需要部署yarn环境，并把SPARK_HOME加入fate_flow启动脚本
