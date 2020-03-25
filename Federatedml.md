@@ -53,67 +53,90 @@ A: 可以通过对加入方的数据对模型提升效果来评判。目前参�
 13. **Q: role parameter 与 algorithm parameter的区别？**  
 A: role_parameters表示的是各个party独有的参数，比如输入数据的表库名、以及对该数据的处理方法。 algorithm_parameters表示的是算法各方共同的运行参数，大部分情况下算法参数都可以写在algorithm_parameters.
 
-14. **Q: 替换新数据后，为什么训练模型会报overflow/infinite错误？**  
-A: 在计算梯度的时候，LR使用了0点附近的泰勒展开的，如果偏离0点太多，有可能误差会很大，导致浮点数爆炸了。可以通过数据归一化避免。
+14. **Q: 如何跑自己的数据呢？比如说使用纵向LR算法**  
+A: 首先，使用fate_flow上传自己的数据，记录下对应的table和table name，具体上传流程参考这里的upload guide:https://github.com/FederatedAI/FATE/tree/master/doc
+然后在example下有hetero_lr的文件夹，里面有例子的dsl和conf，把conf里面的数据table和table_name换成刚刚上传了的数据表
+然后利用fate_flow的接口启动任务即可，具体启动命令，在文件夹下有README
 
-15. **Q: Guest/Host可以有一方没有feature吗？**  
+15. **Q: 替换新数据后，为什么训练模型会报overflow/infinite错误？**  
+A: 在计算梯度的时候，LR使用了0点附近的泰勒展开的，如果偏离0点太多，有可能误差会很大，导致浮点数爆炸了。可以通过数据归一化避免。可以在配置的dsl里面添加数据归一化模块，具体可以参考一下example里面的文件名带dsl的配置文件。
+
+16. **Q: Guest/Host可以有一方没有feature吗？**  
 A: 目前纵向场景不支持某一方没有feature。如果guest只有id和y，可以考虑添加一列特征，值都是0.00001这样。不过这种做法存在一定风险。
 目前FATE的组件需要特征不为空：因为在纵向联邦场景，我们认为双方都需要有数据参与建模，如果某一方特征为空，我们更希望这被提前感知到。
 
-16. **Q: 如果有一方的模型效果比较差或者有一方恶意的降低模型效果，最后会不会拉低多方的平均的模型效果？**  
+17. **Q: 如果有一方的模型效果比较差或者有一方恶意的降低模型效果，最后会不会拉低多方的平均的模型效果？**  
 A: 可以参考数据并行的分布式训练来考虑：
     1. 一方模型效果比较差: 如果是这一方数据很差(脏数据), 那看这一方的权重，会一定程度拉低效果；如果仅仅是这一方的数据比较偏，那其实影响有可能是正面的
     2. 一方恶意降低模型效果: 用模型平均防范不了恶意攻击导致的建模效果降低，也有一些方法可以减少损害 比如改用调和平均。不过我们这边的假设是honest but curious，这种不遵守协议的并不符合。
 
-17. **Q: FATE现在使用了哪些加密协议呢？**  
+18. **Q: FATE现在使用了哪些加密协议呢？**  
 A: 我们会根据不同算法特点选择合适的加密算法。
 目前我们除用到同态加密Paillier外，还实现了secret-share （SPDZ），将其用在纵向pearson相关性计算算法，DNN没有使用。
 
-18. **Q: 可以不加密使用FATE交互吗？**  
+19. **Q: 可以不加密使用FATE交互吗？**  
 A: FATE本身定位为一种安全的计算框架，我们会根据不同场景，不同算法设计不同加密机制，同一个算法也会支持不同等级的加密机制供用户选择。但是完全不加密的方式，目前FATE还不提供
 
-19. **Q: 各种examples使用样例数据的来源?**  
+20. **Q: 各种examples使用样例数据的来源?**  
 A: 请参照相关说明[文档](https://github.com/FederatedAI/FATE/tree/master/examples/data).
 
-20. **Q: 如何在job配置文件中设置某参数数值为空（None）？**  
+21. **Q: 如何在job配置文件中设置某参数数值为空（None）？**  
 A: 配置文件中设为null即可。
 
-21. **Q: 在处理数据时报错 AttributeError:"NoneType object has no items"？**  
+22. **Q: 在处理数据时报错 AttributeError:"NoneType object has no items"？**  
 A: 前期版本中eggroll不支持单个超过32M数值，此问题已在1.3版本修正，更新版本后可解决此问题。
 
-22. **Q: 在使用hetero联邦学习的时候，我想让host方来预测结果，请问有没有办法做到？**  
+23. **Q: 在使用hetero联邦学习的时候，我想让host方来预测结果，请问有没有办法做到？**  
 A: 因为这么干有安全风险，我们现在是不支持的。
 
-23. **Q: 是否所有算法都需要arbiter这一角色呢？有没有实现了没有第三方情况下的联邦学习呢？**  
+24. **Q: 是否所有算法都需要arbiter这一角色呢？有没有实现了没有第三方情况下的联邦学习呢？**  
 A: 目前hetero_secureboost, hetero_nn是不需要第三方的。
 
-24. **Q: 我该怎么看运行日志呢？**  
+25. **Q: 我该怎么看运行日志呢？**  
 A: federatedml的日志是可以在fateboard的dashboard下与部署文件夹下的logs文件夹中看到的。
 
-25. **Q: 在使用hetero联邦学习的时候，我想让host方来预测结果，请问有没有办法做到？**  
+26. **Q: 在使用hetero联邦学习的时候，我想让host方来预测结果，请问有没有办法做到？**  
 A: 因为这么干有安全风险，我们现在是不支持的。
 
-26. **Q: 模型训练好后只能离线预测吗？**  
-A: 可以关注下我们的FATE-serving。
+27. **Q: 模型训练好后只能离线预测吗？有没有办法将模型落地呢？**  
+A: 可以关注下我们的FATE-serving, 支持在线预测。 目前支持的模型是HeteroLR\SecureBoost，后续会支持更多在线模型预测。
 
-27. **Q: 横向联邦学习，和分布式训练是什么关系？**  
+28. **Q: 横向联邦学习，和分布式训练是什么关系？**  
 A: 抛开加密部分，大体上训练流程是类似的，差异主要在：
 1. 数据假设不一样， 分布式训练一般都是同分布的数据，联邦学习大多数都是非同分布的
 2. 引入信息保护的策略。
 
-28. **Q: y值参与计算和传输的只有training环节吧？**  
+29. **Q: y值参与计算和传输的只有training环节吧？**  
 A: 不一定，特征工程里面也可能用到，在特征分箱里面，会将加密的label传给host
 
-29. **Q: 部署时arbiter可以和host放一起吗？arbiter可以和guest放一起吗？一定需要arbiter参与吗？**  
+30. **Q: 部署时arbiter可以和host放一起吗？arbiter可以和guest放一起吗？一定需要arbiter参与吗？**  
 A:  arbiter和host放一起是可以的。arbiter和guest放在一起，可能会造成模型和用户级别信息的泄漏，横向联邦场景中，有两种情况。 一种是明文模型存在中心点，那么预测阶段自己方已有模型，无需协作方。一种是FATE已实现的横向LR加密训练，那么预测阶段需要持有模型方arbiter进行协作。
 
-30. **Q: guest方可以只有label没有数据吗？**
-A: 可以在guest那边，手动加一列X，X的取值很小，比如0.00001这样。
+31. **Q: guest方可以只有label没有数据吗？**
+A: 可以在guest那边，手动加一列X，X的取值很小，比如0.00001这样。但是只有y有一定泄露数据的风险。
 
-30. **Q: 支持spark作为计算引擎的这个两点有介绍文档吗？**
+32. **Q: 支持spark作为计算引擎的这个两点有介绍文档吗？**
 A: 请见https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.x-examples#use-spark
 
-31. **Q: 请问联邦学习纵向在预测的时候，一方数据欠缺能够预测吗？**  
+33. **Q: 请问联邦学习纵向在预测的时候，一方数据欠缺能够预测吗？**  
 A: secureboost是可以支持的，当成缺失值。如果是HeteroLR，会看成特征值全0，这个可能会影响效果。
+
+34. **Q: transfer variable是能收发DTable吗？**  
+A: python object都是可以收发的。
+
+35. **Q: 提交predict任务支持评估预测结果吗？**  
+A: 可以的，需要在dsl里面evaluation对应的模块增加"need_deploy": true。但是需要注意的是，纵向场景下，只有guest可以跑评估预测，所以host的"need_deploy"应该还是false。
+
+36. **Q: 所有的组件的run 都是从modelbase 开始的么？**  
+A: 每个模型都需要有run\export_model\save_data的接口来给fate_flow调用，modelbase提供了一些共同的函数，现在各模型继承它，然后根据需要重载。
+
+37. **Q: 运行FATE的算法比较慢，可能是什么问题呢？**  
+A:有可能和partition的设置有关，我们默认的参数是10个partition的，如果比核数多，可能会导致慢了一倍，建议将partition改成和核数相同，会快一些 ；或者可能因为加密较慢，可以调整为更快的加密算法，比如Secureboost可以适应iterativeAffine加密。
+
+
+
+
+
+
 
 
