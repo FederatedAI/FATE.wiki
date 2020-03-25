@@ -131,7 +131,7 @@ A: 可以的，需要在dsl里面evaluation对应的模块增加"need_deploy": t
 A: 每个模型都需要有run\export_model\save_data的接口来给fate_flow调用，modelbase提供了一些共同的函数，现在各模型继承它，然后根据需要重载。
 
 37. **Q: 运行FATE的算法比较慢，可能是什么问题呢？**  
-A:有可能和partition的设置有关，我们默认的参数是10个partition的，如果比核数多，可能会导致慢了一倍，建议将partition改成和核数相同，会快一些 ；或者可能因为加密较慢，可以调整为更快的加密算法，比如Secureboost可以适应iterativeAffine加密。
+A:有可能和partition的设置有关，我们默认的参数是10个partition的，如果比核数多，可能会导致慢了一倍，建议将partition改成和核数相同，会快一些 ；或者可能因为加密较慢，可以调整为更快的加密算法，比如Secureboost可以使用iterativeAffine加密。
 
 
 
