@@ -17,5 +17,11 @@ A: 这个是不支持的，但是如果有这个需求，可以到federatedml/tr
 5. **Q: secureboost现在是否支持缺失值?**
 A: 1.2开始secureboost支持缺失值，目前样例数据中也有带缺失值的[数据](https://github.com/FederatedAI/FATE/blob/master/examples/data/ionosphere_scale_a.csv) 可以试验。
 
-6. **Q: validation_freqs这个参数会影响训练过程的secureboost中树的分裂嘛？还是只是用来展示当前模型在验证集上的效果？**
+6. **Q: validation_freqs这个参数会影响训练过程的secureboost中树的分裂嘛？还是只是用来展示当前模型在验证集上的效果？**   
 A: 是用来展示的。
+
+7. **Q: SecureBoost在第一棵树第一个节点分裂时，传输的gi是否会泄露label信息？**   
+A: 同态加密对每次y的加密都会不一样的，所以host拿不到gi的信息。如果还有顾虑的话，可以按照paper上面描述，第一个树完全用guest特征来建树。 fate-1.5会推出这个feature.
+
+8. **Q: SecureBoost在传输信息中加入混淆之后，是否会影响host这边的分桶(get_histogram)？**    
+A: 加的是r^n(r是混淆），r^n * lambda % (n^2) = 1，刚好等于phi(n^2)
