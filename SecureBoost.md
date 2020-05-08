@@ -28,3 +28,6 @@ A: 加的是r^n(r是混淆），r^n * lambda % (n^2) = 1，刚好等于phi(n^2)
 
 9. **Q: 在Secureboost中每轮训练的模型该如何导出?**    
 A: 目前是不支持checkpoint的，checkpoint和warmstart已经在我们的规划当中了。
+
+10. **Q: 为什么调整encrypted_mode_calculator_param.mode参数对boost运行时间改进效果不？ 如何提升效率？**  
+A: boost的计算里面，直方图的加法占了很大一部分，同态加密的加法在boost里面体现了出来，可以换下IterativeAffine，会快一点。
