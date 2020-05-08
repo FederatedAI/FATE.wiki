@@ -25,3 +25,6 @@ A: 同态加密对每次y的加密都会不一样的，所以host拿不到gi的�
 
 8. **Q: SecureBoost在传输信息中加入混淆之后，是否会影响host这边的分桶(get_histogram)？**    
 A: 加的是r^n(r是混淆），r^n * lambda % (n^2) = 1，刚好等于phi(n^2)
+
+9. **Q: 在Secureboost中每轮训练的模型该如何导出?**    
+A: 目前是不支持checkpoint的，checkpoint和warmstart已经在我们的规划当中了。
