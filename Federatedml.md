@@ -25,7 +25,7 @@ A: 双方建模的任务，一般都是guest端发起的。但是发起任务之
 
 5. **Q: 如何对建好的模型做离线预测? 离线预测也需要联邦吗？** 
 A: 在训练好模型以后，记录下model version和model id(可以在提交任务的runtime_conf下面找到，或者根据fate flow接口按照jobid查询到)，然后在example下，有一个样例的predict配置，将两项内容填进去，同时配好多方信息，再启动任务即可。
-具体流程可参考[文档](https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.0-examples#step3-start-your-predict-task)。 在纵向场景下，离线预测也是需要各方参与的。而在横向场景下，各方可以使用得到的模型在本地预测。
+具体流程可参考[文档](https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.0-examples#step3-start-your-predict-task) 在纵向场景下，离线预测也是需要各方参与的。而在横向场景下，各方可以使用得到的模型在本地预测。
 
 6. **Q: 现在哪些算法支持多个host建模了呢**  
 A: 目前交集(Intersect)，横向和纵向的逻辑回归(Homo/Hetero-LR)，纵向的线性回归(Hetero-LinR)、纵向SecureBoost,联邦特征分箱和联邦特征选择均已支持多个数据提供方(Host)参与建模。
@@ -133,10 +133,5 @@ A: 每个模型都需要有run\export_model\save_data的接口来给fate_flow调
 37. **Q: 运行FATE的算法比较慢，可能是什么问题呢？**  
 A:有可能和partition的设置有关，我们默认的参数是8个partition的，如果比核数多，可能会导致慢了一倍，建议将partition改成和核数相同，会快一些 ；或者可能因为加密较慢，可以调整为更快的加密算法，比如Secureboost可以使用iterativeAffine加密。
 
-
-
-
-
-
-
-
+38. **Q: 请问“validation_freqs”参数的对数据的验证是指什么验证呢？类似于交叉验证的作用嘛？ 这个取值有没有建议的范围呢？**
+A:  这是指在训练过程中评估的频率，会使用验证集的数据，每过几轮，评估一下目前的效果这样。如果没有这个需求，可以不设置，不影响最终建模结果的。
