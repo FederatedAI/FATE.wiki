@@ -31,7 +31,7 @@ A: 在训练好模型以后，记录下model version和model id(可以在提交�
 A: 目前交集(Intersect)，横向和纵向的逻辑回归(Homo/Hetero-LR)，纵向的线性回归(Hetero-LinR)、纵向SecureBoost,联邦特征分箱和联邦特征选择均已支持多个数据提供方(Host)参与建模。
 
 8. **Q: 多host的任务配置如何配**  
-A: 各支持多host的模块均在https://github.com/FederatedAI/FATE/tree/master/examples 里提供多host配置样例。可以参考样例调整配置。
+A: 各支持多host的模块均在[examples](https://github.com/FederatedAI/FATE/tree/master/examples) 里提供多host配置样例。可以参考样例调整配置。
 
 9. **Q: 如何使用Spark模式**  
 A: 1. 首先需要部署yarn环境，并把SPARK_HOME加入fate_flow启动脚本
@@ -132,5 +132,5 @@ A: 每个模型都需要有run\export_model\save_data的接口来给fate_flow调
 38. **Q: 运行FATE的算法比较慢，可能是什么问题呢？**  
 A: 有可能和partition的设置有关，我们默认的参数是8个partition的，如果比核数多，可能会导致慢了一倍，建议将partition改成和核数相同，会快一些 ；或者可能因为加密较慢，可以调整为更快的加密算法，比如Secureboost可以使用iterativeAffine加密。
 
-39. **Q: 请问“validation_freqs”参数的对数据的验证是指什么验证呢？类似于交叉验证的作用嘛？ 这个取值有没有建议的范围呢？**
+39. **Q: 请问“validation_freqs”参数的对数据的验证是指什么验证呢？类似于交叉验证的作用嘛？这个取值有没有建议的范围呢？**  
 A: 这是指在训练过程中评估的频率，会使用验证集的数据，每过几轮，评估一下目前的效果这样。如果没有这个需求，可以不设置，不影响最终建模结果的。
