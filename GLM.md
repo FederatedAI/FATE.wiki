@@ -3,7 +3,7 @@
 # 常见问题
 
 1. **Q: homo_lr或者hetero_lr的原理？**    
-A: 请参考github上的算法[介绍](https://github.com/FederatedAI/FATE/blob/master/federatedml/linear_model/logistic_regression/README.md).
+A: 请参考github上的算法[介绍](https://github.com/FederatedAI/FATE/blob/master/python/federatedml/linear_model/logistic_regression).
 我们的官网上也有详细介绍。
 
 2. **Q: 目前1.1版本的 纵向lr好像有点慢，一次迭代通信需要3次，再加上同态加密时间开销好像很大。请问目前有比较快的策略嘛？**    
@@ -20,7 +20,7 @@ A: 这个数据是加密的，所以不会有泄漏风险，整个结果都是�
 A: 1.1版本以前可以，1.1以后不行。1.1以前可以把lr参数里面的EncryptParam里面的method设置为None就可以。
 
 6. **Q: 逻辑回归目前有没有调整参数初始化的方法呢？**    
-A: 目前LR提供的初始化方法可以参考 ,https://github.com/FederatedAI/FATE/blob/master/federatedml/param/logistic_regression_param.py#L30
+A: 目前LR提供的初始化方法可以参考[相关定义](https://github.com/FederatedAI/FATE/blob/master/python/federatedml/param/init_model_param.py)
 
 7. **Q: homo_lr 中 变量 re_encrypt_batches 的作用是什么呢？**    
 A: 在横向计算泰勒梯度时，加密的数经过多次运算后容易溢出，因此需要解密再加密回来，这个re_encrypt_batches 是用来控制多少个batch做一次re_encrypt的
