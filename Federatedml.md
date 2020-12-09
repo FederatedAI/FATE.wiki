@@ -3,14 +3,14 @@
 # 常见问题
 
 1. **Q: 每个算法组件的参数列表应该去哪里查看？**  
-A: 我们在github上有参数列表[文件](https://github.com/FederatedAI/FATE/tree/master/federatedml/param).
+A: 我们在github上有参数定义[文件](https://github.com/FederatedAI/FATE/tree/master/python/federatedml/param).
 同时在example下各个算法中，也有例子的配置文件可供大家参考。
 后续会有专门的文档页面。
 
 2. **Q: federatedml相关的文档都有哪些？**  
 A: 我们在github的federatedml文件夹下有各个算法的列表，对应算法有链接连到具体算法的文档中。
 具体可以参考：
-https://github.com/FederatedAI/FATE/tree/master/federatedml
+https://github.com/FederatedAI/FATE/tree/master/python/federatedml
 
 3. **Q: Guest,Host, Arbiter分别是什么?**  
 A: Guest表示数据应用方，Host是数据提供方，在纵向算法中，Guest是有标签y的一方。arbiter是用来辅助多方完成联合建模的，主要的作用是用来聚合梯度或者模型,比如纵向lr里面,各方将自己一半的梯度发送给arbiter，然后arbiter再联合优化等等,arbiter还参与以及分发公私钥，进行加解密服务等等
@@ -25,7 +25,7 @@ A: 双方建模的任务，一般都是guest端发起的。但是发起任务之
 
 6. **Q: 如何对建好的模型做离线预测? 离线预测也需要联邦吗？** 
 A: 在训练好模型以后，记录下model version和model id(可以在提交任务的runtime_conf下面找到，或者根据fate flow接口按照jobid查询到)，然后在example下，有一个样例的predict配置，将两项内容填进去，同时配好多方信息，再启动任务即可。
-具体流程可参考[文档](https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.0-examples#step3-start-your-predict-task) 在纵向场景下，离线预测也是需要各方参与的。而在横向场景下，各方可以使用得到的模型在本地预测。
+具体流程可参考[文档](https://github.com/FederatedAI/FATE/tree/master/examples) 在纵向场景下，离线预测也是需要各方参与的。而在横向场景下，各方可以使用得到的模型在本地预测。
 
 7. **Q: 现在哪些算法支持多个host建模了呢**  
 A: 目前交集(Intersect)，横向和纵向的逻辑回归(Homo/Hetero-LR)，纵向的线性回归(Hetero-LinR)、纵向SecureBoost,联邦特征分箱和联邦特征选择均已支持多个数据提供方(Host)参与建模。
@@ -114,23 +114,20 @@ A:  arbiter和host放一起是可以的。arbiter和guest放在一起，可能�
 32. **Q: guest方可以只有label没有数据吗？**
 A: 可以在guest那边，手动加一列X，X的取值很小，比如0.00001这样。但是只有y有一定泄露数据的风险。
 
-33. **Q: 支持spark作为计算引擎的这个两点有介绍文档吗？**
-A: 请见https://github.com/FederatedAI/FATE/tree/master/examples/federatedml-1.x-examples#use-spark
-
-34. **Q: 请问联邦学习纵向在预测的时候，一方数据欠缺能够预测吗？**  
+33. **Q: 请问联邦学习纵向在预测的时候，一方数据欠缺能够预测吗？**  
 A: secureboost是可以支持的，当成缺失值。如果是HeteroLR，会看成特征值全0，这个可能会影响效果。
 
-35. **Q: transfer variable是能收发DTable吗？**  
+34. **Q: transfer variable是能收发DTable吗？**  
 A: python object都是可以收发的。
 
-36. **Q: 提交predict任务支持评估预测结果吗？**  
-A: 可以的，需要在dsl里面evaluation对应的模块增加"need_deploy": true。但是需要注意的是，纵向场景下，只有guest可以跑评估预测，所以host的"need_deploy"应该还是false。
+35. **Q: 提交predict任务支持评估预测结果吗？**  
+A: 可以的，需要在dsl里面evaluation对应的模块增加"need_deploy": true。但是需要注意的是，纵向场景下，只有guest可以跑评估预测，所以host的"need_deploy"应该还是false。使用DSL v2可以在模型外直接添加新evaluation组件，具体使用请参考[这里](https://github.com/FederatedAI/FATE/blob/master/doc/dsl_conf_v2_setting_guide.rst)
 
-37. **Q: 所有的组件的run 都是从modelbase 开始的么？**  
+36. **Q: 所有的组件的run 都是从modelbase 开始的么？**  
 A: 每个模型都需要有run\export_model\save_data的接口来给fate_flow调用，modelbase提供了一些共同的函数，现在各模型继承它，然后根据需要重载。
 
-38. **Q: 运行FATE的算法比较慢，可能是什么问题呢？**  
+37. **Q: 运行FATE的算法比较慢，可能是什么问题呢？**  
 A: 有可能和partition的设置有关，我们默认的参数是8个partition的，如果比核数多，可能会导致慢了一倍，建议将partition改成和核数相同，会快一些 ；或者可能因为加密较慢，可以调整为更快的加密算法，比如Secureboost可以使用iterativeAffine加密。
 
-39. **Q: 请问“validation_freqs”参数的对数据的验证是指什么验证呢？类似于交叉验证的作用嘛？这个取值有没有建议的范围呢？**  
+38. **Q: 请问“validation_freqs”参数的对数据的验证是指什么验证呢？类似于交叉验证的作用嘛？这个取值有没有建议的范围呢？**  
 A: 这是指在训练过程中评估的频率，会使用验证集的数据，每过几轮，评估一下目前的效果这样。如果没有这个需求，可以不设置，不影响最终建模结果的。
