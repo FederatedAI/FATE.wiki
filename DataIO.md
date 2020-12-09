@@ -3,8 +3,8 @@
 # 常见问题
 
 1. **Q: 如何查看dtable数据**  
-A: 可以通过dtable的collect接口把所有数据拉到本地，也可以调用first接口，直接查看第一条。详情请查看doc下的[session文档](https://github.com/FederatedAI/FATE/tree/master/doc/api/session_api.md). 
-如果table里面是instance需要查看详细数据，需要调取.features查看，例如：table.first()[1].features.
+A: 可以通过FATE-Flow Client接口把所有数据拉到本地，详情请查看[相关文档](https://github.com/FederatedAI/FATE/tree/master/python/fate_client/flow_client#data)。
+也可以使用eggroll直接读取数据，详情请查看[样例](https://github.com/WeBankFinTech/eggroll/blob/main/python/eggroll/roll_pair/test/test_roll_pair.py)。
 
 2. **Q: 上传数据中的列名有什么规范呢？**  
 A: 以指定第几列是y，详情可参考dataio的配置文件，但是第一列必须是id，id可以是这些类型:['float','float64','int','int64','str','long']
