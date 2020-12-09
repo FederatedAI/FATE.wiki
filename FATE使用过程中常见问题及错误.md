@@ -9,7 +9,7 @@
 
 4. **请问数据上传之后是存到了默认的数据库里了吗？怎么查看呢**  
 默认的数据库应该只是存下了数据的元信息，数据存放的文件夹是fate/data-dir/lmdb/{job_id}.
-如果要查看数据可以用 python fate_flow_client.py -f download -n table_namespace -t table_name -w work_mode -o save_file （参考https://github.com/FederatedAI/FATE/tree/master/examples）或使用[FATE-Flow Client](https://github.com/FederatedAI/FATE/tree/master/python/fate_client/flow_client)进行互动。
+如果要查看数据可以使用[FATE-Flow Client](https://github.com/FederatedAI/FATE/tree/master/python/fate_client/flow_client)进行互动。
 
 5. **如果guest方只有Y，没有任何X，guest方的所有特征处理及模型训练是要设置need_run为false吗？**  
 特征工程的组件，默认need_run为true即可，训练组件，如lr和secureboost是不能设置为false的，可以在guest那边，手动加一列X，X的取值很小，比如0.00001这样，但是这样做对guest可能存在泄露y的风险，不太建议这样做。
