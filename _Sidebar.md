@@ -1,6 +1,6 @@
 ## Federatedml 
 * [Data io](https://github.com/FederatedAI/FATE/wiki/DataIO)
-* [Algorithm](https://github.com/FederatedAI/FATE/wiki/Fate_federatedml)
+* [Algorithm](https://github.com/FederatedAI/FATE/wiki/Federatedml)
 * [Feature Engineering](https://github.com/FederatedAI/FATE/wiki/Feature_Engineering)
 * [GLM](https://github.com/FederatedAI/FATE/wiki/GLM)
 * [Homogeneous Framework](https://github.com/FederatedAI/FATE/wiki/Homogeneous_Framework)
