@@ -28,3 +28,6 @@
 
 10. **请问有什么方式能够删除一些测试任务占用的存储空间？**  
 standalone在 data目录下，可以删除IN_MEMORY。 cluster的话data-dir目录的IN_MEMORY。
+
+11. **使用 eggroll 引擎时，任务状态不正确，如日志有报错，但任务状态却是 success**
+参考 [Eggroll部署文档](https://github.com/WeBankFinTech/eggroll/blob/main/deploy/Eggroll%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3%E8%AF%B4%E6%98%8E.md)，检查 `eggroll/conf/eggroll.properties` 里的 `eggroll.rollsite.party.id`，是否与 `eggroll/conf/route_table.json` 里的一致。
