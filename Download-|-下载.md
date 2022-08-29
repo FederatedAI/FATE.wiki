@@ -2,37 +2,37 @@
 
 多方部署（推荐）
 
-[1.9.0]()
+[AnsibleFATE_1.9.0_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/AnsibleFATE_1.9.0_release-offline.tar.gz)
 
 **Cluster**
 
 多方部署
 
-[1.9.0]()
+[fate_cluster_install_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/fate_cluster_install_1.9.0_release.tar.gz)
 
 **Standalone**
 
-单机版
+单机版（直接部署）
 
-[1.9.0]()
+[standalone_fate_install_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/standalone_fate_install_1.9.0_release.tar.gz)
 
 **Docker Standalone**
 
-单机版 Docker 镜像
+单机版（Docker 镜像）
 
-[1.9.0]()
+[standalone_fate_docker_image_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/standalone_fate_docker_image_1.9.0_release.tar.gz)
 
 **Python Packages**
 
 FATE 依赖的第三方库
 
-[1.9.0]()
+[pip_packages_fate_1.9.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/pip_packages_fate_1.9.0.tar.gz)
 
 **FATE Install**
 
 不包含第三方组件的 FATE、FATE-Flow、FATE-Board 和 Eggroll
 
-[1.9.0]()
+[fate_install_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/fate_install_1.9.0_release.tar.gz)
 
 
 
