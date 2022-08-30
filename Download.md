@@ -31,6 +31,13 @@
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
 | [Cluster FATE 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [fate_cluster_install_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/fate_cluster_install_1.9.0_release.tar.gz) |
+| [Cluster FATE 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [fate_cluster_install_1.8.0_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/fate_cluster_install_1.8.0_release-c7-u18.tar.gz)
+| [Cluster FATE 1.7.2](https://github.com/FederatedAI/FATE/releases/tag/v1.7.2) | 01 Mar 2022 | [fate_cluster_install_1.7.2_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.2_release-c7-u18.tar.gz)
+| [Cluster FATE 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022 | [fate_cluster_install_1.7.1.1_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.1.1_release-c7-u18.tar.gz)
+| [Cluster FATE 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1) | 12 Jan 2022 | [fate_cluster_install_1.7.1_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.1_release-c7-u18.tar.gz)
+| [Cluster FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0) | 24 Nov 2021 | [fate_cluster_install_1.7.0_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.0_release-c7-u18.tar.gz)
+| [Cluster FATE 1.6.1](https://github.com/FederatedAI/FATE/releases/tag/v1.6.1) | 14 Sep 2021 | [fate_cluster_install_1.7.0_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.6.1_release-c7-u18.tar.gz)
+| [Cluster FATE 1.6.0](https://github.com/FederatedAI/FATE/releases/tag/v1.6.0) | 31 Mar 2021 | [fate_cluster_install_1.7.0_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.6.0_release-c7-u18.tar.gz)
 
 **Standalone**
 
