@@ -64,6 +64,13 @@ FATE 依赖的第三方库
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
 | [PIP Packages 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [pip_packages_fate_1.9.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/pip_packages_fate_1.9.0.tar.gz) |
+| [PIP Packages 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [pip-packages-fate-1.8.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/pip-packages-fate-1.8.0.tar.gz) |
+| [PIP Packages 1.7.2](https://github.com/FederatedAI/FATE/releases/tag/v1.7.2) | 01 Mar 2022 | [pip-packages-fate-1.7.2.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.7.2.tar.gz) |
+| [PIP Packages 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022 | [pip-packages-fate-1.7.1.1.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.7.1.1.tar.gz) |
+| [PIP Packages 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1) | 12 Jan 2022 | [pip-packages-fate-1.7.1.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.7.1.tar.gz) |
+| [PIP Packages 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0) | 24 Nov 2021 | [pip-packages-fate-1.7.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.7.0.tar.gz) |
+| [PIP Packages 1.6.1](https://github.com/FederatedAI/FATE/releases/tag/v1.6.1) | 14 Sep 2021 | [pip-packages-fate-1.6.1.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.6.1.tar.gz) |
+| [PIP Packages 1.6.0](https://github.com/FederatedAI/FATE/releases/tag/v1.6.0) | 31 Mar 2021 | [pip-packages-fate-1.6.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.6.0.tar.gz) |
 
 **FATE Install**
 
