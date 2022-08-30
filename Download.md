@@ -1,8 +1,20 @@
-**AnsibleFATE**
+**AnsibleFATE Offline**
 
-多方部署（推荐）
+多方部署（推荐）离线版（无需外网）
 
-[AnsibleFATE_1.9.0_release_offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/AnsibleFATE_1.9.0_release_offline.tar.gz)
+| Release version | Release date | Download |
+| --- | --- | --- |
+| [AnsibleFATE 1.9.0 offline](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 18 Apr 2022 | [AnsibleFATE_1.9.0_release_offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/AnsibleFATE_1.9.0_release_offline.tar.gz) |
+| [AnsibleFATE 1.8.0 offline](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [AnsibleFATE_1.8.0_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/AnsibleFATE_1.8.0_release-offline.tar.gz)
+
+**AnsibleFATE Online**
+
+多方部署（推荐）在线版（需外网下载相应组件）
+
+| Release version | Release date | Download |
+| --- | --- | --- |
+| [AnsibleFATE 1.9.0 online](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 18 Apr 2022 | [AnsibleFATE_1.9.0_release_offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/AnsibleFATE_1.9.0_release_online.tar.gz) |
+| [AnsibleFATE 1.8.0 online](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [AnsibleFATE_1.8.0_release-online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/AnsibleFATE_1.8.0_release-online.tar.gz) |
 
 **Cluster**
 
