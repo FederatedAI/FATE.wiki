@@ -1,4 +1,4 @@
-## [Download | 下载](wiki/Download-%7C-下载)
+## [Download](wiki/Download)
 
 ## Federatedml 
 * [Data io](https://github.com/FederatedAI/FATE/wiki/DataIO)
