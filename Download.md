@@ -46,7 +46,7 @@
 
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
-| [Standalone FATE 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [standalone_fate_docker_image_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/standalone_fate_docker_image_1.9.0_release.tar.gz) |
+| [Docker Standalone FATE 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [standalone_fate_docker_image_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/standalone_fate_docker_image_1.9.0_release.tar.gz) |
 
 **Python Packages**
 
