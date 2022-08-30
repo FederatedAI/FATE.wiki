@@ -1,16 +1,5 @@
 ## [Download](https://github.com/FederatedAI/FATE/wiki/Download)
 
-## Federatedml 
-* [Data io](https://github.com/FederatedAI/FATE/wiki/DataIO)
-* [Algorithm](https://github.com/FederatedAI/FATE/wiki/Federatedml)
-* [Feature Engineering](https://github.com/FederatedAI/FATE/wiki/Feature_Engineering)
-* [GLM](https://github.com/FederatedAI/FATE/wiki/GLM)
-* [Homogeneous Framework](https://github.com/FederatedAI/FATE/wiki/Homogeneous_Framework)
-* [Intersect](https://github.com/FederatedAI/FATE/wiki/Intersect)
-* [Secure Boost](https://github.com/FederatedAI/FATE/wiki/SecureBoost)
-* [NN](https://github.com/FederatedAI/FATE/wiki/NN)
-* [SecureProtocol](https://github.com/FederatedAI/FATE/wiki/SecureProtocol)
-
 ## 常见使用问题  
 * [常见使用问题](https://github.com/FederatedAI/FATE/wiki/FATE%E4%BD%BF%E7%94%A8%E8%BF%87%E7%A8%8B%E4%B8%AD%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E5%8F%8A%E9%94%99%E8%AF%AF)
 * [数据导入清理及结果查看](https://github.com/FederatedAI/FATE/wiki/%E6%95%B0%E6%8D%AE%E5%AF%BC%E5%85%A5%E6%B8%85%E7%90%86%E5%8F%8A%E7%BB%93%E6%9E%9C%E6%9F%A5%E7%9C%8B) 
