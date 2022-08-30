@@ -10,8 +10,6 @@
 | [AnsibleFATE offline 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022 | [AnsibleFATE_1.7.1.1_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.1.1_release-offline.tar.gz)
 | [AnsibleFATE offline 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1) | 12 Jan 2022 | [AnsibleFATE_1.7.1_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.1_release-offline.tar.gz)
 | [AnsibleFATE offline 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0) | 24 Nov 2021 | [AnsibleFATE_1.7.0_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.0_release-offline.tar.gz)
-| [AnsibleFATE offline 1.6.1](https://github.com/FederatedAI/FATE/releases/tag/v1.6.1) | 14 Sep 2021 | [AnsibleFATE_1.6.1_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.6.1_release-offline.tar.gz)
-| [AnsibleFATE offline 1.6.0](https://github.com/FederatedAI/FATE/releases/tag/v1.6.0) | 31 Mar 2021 | [AnsibleFATE_1.6.0_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.6.0_release-offline.tar.gz)
 
 **AnsibleFATE Online**
 
@@ -25,8 +23,6 @@
 | [AnsibleFATE online 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022 | [AnsibleFATE_1.7.1.1_release-online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.1.1_release-online.tar.gz)
 | [AnsibleFATE online 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1) | 12 Jan 2022 | [AnsibleFATE_1.7.1_release-online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.1_release-online.tar.gz)
 | [AnsibleFATE online 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0) | 24 Nov 2021 | [AnsibleFATE_1.7.0_release-online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.0_release-online.tar.gz)
-| [AnsibleFATE online 1.6.1](https://github.com/FederatedAI/FATE/releases/tag/v1.6.1) | 14 Sep 2021 | [AnsibleFATE_1.6.1_release-online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.6.1_release-online.tar.gz)
-| [AnsibleFATE online 1.6.0](https://github.com/FederatedAI/FATE/releases/tag/v1.6.0) | 31 Mar 2021 | [AnsibleFATE_1.6.0_release-online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.6.0_release-online.tar.gz)
 
 **Cluster**
 
