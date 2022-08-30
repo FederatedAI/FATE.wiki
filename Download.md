@@ -47,6 +47,10 @@
 | :---: | :---: | :---: |
 | [Standalone FATE 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [standalone_fate_install_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/standalone_fate_install_1.9.0_release.tar.gz) |
 | [Standalone FATE 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [standalone_fate_install_1.8.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/standalone_fate_install_1.8.0_release.tar.gz) |
+| [Standalone FATE 1.7.2](https://github.com/FederatedAI/FATE/releases/tag/v1.7.2) | 01 Mar 2022 | [standalone_fate_install_1.7.2_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/standalone_fate_install_1.7.2_release.tar.gz) |
+| [Standalone FATE 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022 | [standalone_fate_install_1.7.1.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/standalone_fate_install_1.7.1.1_release.tar.gz) |
+| [Standalone FATE 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1) | 12 Jan 2022 | [standalone_fate_install_1.7.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/standalone_fate_install_1.7.1_release.tar.gz) |
+| [Standalone FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0) | 24 Nov 2021 | [standalone_fate_install_1.7.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/standalone_fate_install_1.7.0_release.tar.gz) |
 
 **Docker Standalone**
 
