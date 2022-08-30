@@ -79,3 +79,10 @@ FATE 依赖的第三方库
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
 | [FATE 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 |  [fate_install_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/fate_install_1.9.0_release.tar.gz) |
+| [FATE 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [FATE_install_1.8.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/FATE_install_1.8.0_release.tar.gz) |
+| [FATE 1.7.2](https://github.com/FederatedAI/FATE/releases/tag/v1.7.2) | 01 Mar 2022 | [FATE_install_1.7.2_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.2_release.tar.gz) |
+| [FATE 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022 | [FATE_install_1.7.1.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.1.1_release.tar.gz) |
+| [FATE 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1) | 12 Jan 2022 | [FATE_install_1.7.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.1_release.tar.gz) |
+| [FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0) | 24 Nov 2021 | [FATE_install_1.7.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.0_release.tar.gz) |
+| [FATE 1.6.1](https://github.com/FederatedAI/FATE/releases/tag/v1.6.1) | 14 Sep 2021 | [FATE_install_1.6.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.6.1_release.tar.gz) |
+| [FATE 1.6.0](https://github.com/FederatedAI/FATE/releases/tag/v1.6.0) | 31 Mar 2021 | [FATE_install_1.6.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.6.0_release.tar.gz) |
