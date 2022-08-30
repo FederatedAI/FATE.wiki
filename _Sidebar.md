@@ -18,5 +18,5 @@
 * [联邦学习相关资料](https://github.com/FederatedAI/FATE/wiki/%E8%81%94%E9%82%A6%E5%AD%A6%E4%B9%A0%E7%9B%B8%E5%85%B3%E8%B5%84%E6%96%99) 
 * [部署常见问题](https://github.com/FederatedAI/FATE/wiki/%E9%83%A8%E7%BD%B2%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98) 
 ## Fate-Flow & Fate-Board
-* [Fate-flow](https://github.com/FederatedAI/FATE/wiki/Fate_flow)
-* [Fate-board](https://github.com/FederatedAI/FATE/wiki/Fate_board)
+* [Fate-Flow](https://github.com/FederatedAI/FATE/wiki/Fate_flow)
+* [Fate-Board](https://github.com/FederatedAI/FATE/wiki/Fate_board)
