@@ -2,7 +2,7 @@
 
 多方部署（推荐）
 
-[AnsibleFATE_1.9.0_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/AnsibleFATE_1.9.0_release-offline.tar.gz)
+[AnsibleFATE_1.9.0_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/AnsibleFATE_1.9.0_release_offline.tar.gz)
 
 **Cluster**
 
