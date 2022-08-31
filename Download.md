@@ -36,8 +36,7 @@
 | [Cluster FATE 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022 | [fate_cluster_install_1.7.1.1_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.1.1_release-c7-u18.tar.gz) |
 | [Cluster FATE 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1) | 12 Jan 2022 | [fate_cluster_install_1.7.1_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.1_release-c7-u18.tar.gz) |
 | [Cluster FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0) | 24 Nov 2021 | [fate_cluster_install_1.7.0_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.0_release-c7-u18.tar.gz) |
-| [Cluster FATE 1.6.1](https://github.com/FederatedAI/FATE/releases/tag/v1.6.1) | 14 Sep 2021 | [fate_cluster_install_1.6.1_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.6.1_release-c7-u18.tar.gz) |
-| [Cluster FATE 1.6.0](https://github.com/FederatedAI/FATE/releases/tag/v1.6.0) | 31 Mar 2021 | [fate_cluster_install_1.6.0_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.6.0_release-c7-u18.tar.gz) |
+
 
 **Standalone**
 
@@ -77,8 +76,7 @@ FATE 依赖的第三方库
 | [PIP Packages 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022 | [pip-packages-fate-1.7.1.1.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.7.1.1.tar.gz) |
 | [PIP Packages 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1) | 12 Jan 2022 | [pip-packages-fate-1.7.1.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.7.1.tar.gz) |
 | [PIP Packages 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0) | 24 Nov 2021 | [pip-packages-fate-1.7.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.7.0.tar.gz) |
-| [PIP Packages 1.6.1](https://github.com/FederatedAI/FATE/releases/tag/v1.6.1) | 14 Sep 2021 | [pip-packages-fate-1.6.1.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.6.1.tar.gz) |
-| [PIP Packages 1.6.0](https://github.com/FederatedAI/FATE/releases/tag/v1.6.0) | 31 Mar 2021 | [pip-packages-fate-1.6.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.6.0.tar.gz) |
+
 
 **FATE Install**
 
@@ -92,5 +90,3 @@ FATE 依赖的第三方库
 | [FATE 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022 | [FATE_install_1.7.1.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.1.1_release.tar.gz) |
 | [FATE 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1) | 12 Jan 2022 | [FATE_install_1.7.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.1_release.tar.gz) |
 | [FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0) | 24 Nov 2021 | [FATE_install_1.7.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.0_release.tar.gz) |
-| [FATE 1.6.1](https://github.com/FederatedAI/FATE/releases/tag/v1.6.1) | 14 Sep 2021 | [FATE_install_1.6.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.6.1_release.tar.gz) |
-| [FATE 1.6.0](https://github.com/FederatedAI/FATE/releases/tag/v1.6.0) | 31 Mar 2021 | [FATE_install_1.6.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.6.0_release.tar.gz) |
