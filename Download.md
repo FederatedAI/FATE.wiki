@@ -4,6 +4,7 @@
 
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
+| [AnsibleFATE offline 1.9.2](https://github.com/FederatedAI/FATE/releases/tag/v1.9.2) | 8 Dec 2022 | [AnsibleFATE_1.9.2_release_offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.2/release/AnsibleFATE_1.9.2_release_offline.tar.gz) |
 | [AnsibleFATE offline 1.9.1](https://github.com/FederatedAI/FATE/releases/tag/v1.9.1) | 23 Nov 2022 | [AnsibleFATE_1.9.1_release_offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.1/release/AnsibleFATE_1.9.1_release_offline.tar.gz) |
 | [AnsibleFATE offline 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [AnsibleFATE_1.9.0_release_offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/AnsibleFATE_1.9.0_release_offline.tar.gz) |
 | [AnsibleFATE offline 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [AnsibleFATE_1.8.0_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/AnsibleFATE_1.8.0_release-offline.tar.gz) |
@@ -18,6 +19,7 @@
 
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
+| [AnsibleFATE online 1.9.2](https://github.com/FederatedAI/FATE/releases/tag/v1.9.2) | 8 Dec 2022 | [AnsibleFATE_1.9.2_release_online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.2/release/AnsibleFATE_1.9.2_release_online.tar.gz) |
 | [AnsibleFATE online 1.9.1](https://github.com/FederatedAI/FATE/releases/tag/v1.9.1) | 23 Nov 2022 | [AnsibleFATE_1.9.1_release_online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.1/release/AnsibleFATE_1.9.1_release_online.tar.gz) |
 | [AnsibleFATE online 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [AnsibleFATE_1.9.0_release_online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/AnsibleFATE_1.9.0_release_online.tar.gz) |
 | [AnsibleFATE online 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [AnsibleFATE_1.8.0_release-online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/AnsibleFATE_1.8.0_release-online.tar.gz) |
@@ -32,6 +34,7 @@
 
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
+| [Cluster FATE 1.9.2](https://github.com/FederatedAI/FATE/releases/tag/v1.9.2) | 8 Dec 2022 | [fate_cluster_install_1.9.2_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.2/release/fate_cluster_install_1.9.2_release.tar.gz) |
 | [Cluster FATE 1.9.1](https://github.com/FederatedAI/FATE/releases/tag/v1.9.1) | 23 Nov 2022 | [fate_cluster_install_1.9.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.1/release/fate_cluster_install_1.9.1_release.tar.gz) |
 | [Cluster FATE 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [fate_cluster_install_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/fate_cluster_install_1.9.0_release.tar.gz) |
 | [Cluster FATE 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [fate_cluster_install_1.8.0_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/fate_cluster_install_1.8.0_release-c7-u18.tar.gz) |
@@ -47,6 +50,7 @@
 
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
+| [Standalone FATE 1.9.2](https://github.com/FederatedAI/FATE/releases/tag/v1.9.2) | 8 Dec 2022 | [standalone_fate_install_1.9.2_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.2/release/standalone_fate_install_1.9.2_release.tar.gz) |
 | [Standalone FATE 1.9.1](https://github.com/FederatedAI/FATE/releases/tag/v1.9.1) | 23 Nov 2022 | [standalone_fate_install_1.9.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.1/release/standalone_fate_install_1.9.1_release.tar.gz) |
 | [Standalone FATE 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [standalone_fate_install_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/standalone_fate_install_1.9.0_release.tar.gz) |
 | [Standalone FATE 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [standalone_fate_install_1.8.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/standalone_fate_install_1.8.0_release.tar.gz) |
@@ -61,6 +65,7 @@
 
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
+| [Docker Standalone FATE 1.9.2](https://github.com/FederatedAI/FATE/releases/tag/v1.9.2) | 8 Dec 2022 | [standalone_fate_docker_image_1.9.2_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.2/release/standalone_fate_docker_image_1.9.2_release.tar.gz) |
 | [Docker Standalone FATE 1.9.1](https://github.com/FederatedAI/FATE/releases/tag/v1.9.1) | 23 Nov 2022 | [standalone_fate_docker_image_1.9.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.1/release/standalone_fate_docker_image_1.9.1_release.tar.gz) |
 | [Docker Standalone FATE 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [standalone_fate_docker_image_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/standalone_fate_docker_image_1.9.0_release.tar.gz) |
 | [Docker Standalone FATE 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [standalone_fate_docker_image_1.8.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/standalone_fate_docker_image_1.8.0_release.tar.gz) |
@@ -75,6 +80,7 @@ FATE 依赖的第三方库
 
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
+| [PIP Packages 1.9.2](https://github.com/FederatedAI/FATE/releases/tag/v1.9.2) | 8 Dec 2022 | [pip_packages_fate_1.9.2.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.2/release/pip_packages_fate_1.9.2.tar.gz) |
 | [PIP Packages 1.9.1](https://github.com/FederatedAI/FATE/releases/tag/v1.9.1) | 23 Nov 2022 | [pip_packages_fate_1.9.1.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.1/release/pip_packages_fate_1.9.1.tar.gz) |
 | [PIP Packages 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 | [pip_packages_fate_1.9.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/pip_packages_fate_1.9.0.tar.gz) |
 | [PIP Packages 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [pip-packages-fate-1.8.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/pip-packages-fate-1.8.0.tar.gz) |
@@ -90,6 +96,7 @@ FATE 依赖的第三方库
 
 | Release version | Release date | Download |
 | :---: | :---: | :---: |
+| [FATE 1.9.2](https://github.com/FederatedAI/FATE/releases/tag/v1.9.2) | 8 Dec 2022 |  [fate_install_1.9.2_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.2/release/fate_install_1.9.2_release.tar.gz) |
 | [FATE 1.9.1](https://github.com/FederatedAI/FATE/releases/tag/v1.9.1) | 23 Nov 2022 |  [fate_install_1.9.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.1/release/fate_install_1.9.1_release.tar.gz) |
 | [FATE 1.9.0](https://github.com/FederatedAI/FATE/releases/tag/v1.9.0) | 31 Aug 2022 |  [fate_install_1.9.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.9.0/release/fate_install_1.9.0_release.tar.gz) |
 | [FATE 1.8.0](https://github.com/FederatedAI/FATE/releases/tag/v1.8.0) | 18 Apr 2022 | [FATE_install_1.8.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.8.0/release/FATE_install_1.8.0_release.tar.gz) |
