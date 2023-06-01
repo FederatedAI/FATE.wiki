@@ -1,4 +1,5 @@
-**AnsibleFATE Offline**
+## FATE部署包
+### **AnsibleFATE Offline**
 
 多方部署离线版（无需外网）
 
@@ -19,7 +20,7 @@
 |   [AnsibleFATE offline 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1)   | 12 Jan 2022  |            [AnsibleFATE_1.7.1_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.1_release-offline.tar.gz)            |
 |   [AnsibleFATE offline 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0)   | 24 Nov 2021  |            [AnsibleFATE_1.7.0_release-offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.0_release-offline.tar.gz)            |
 
-**AnsibleFATE Online**
+### **AnsibleFATE Online**
 
 多方部署在线版（需外网下载相应组件）
 
@@ -40,7 +41,7 @@
 |   [AnsibleFATE online 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1)   | 12 Jan 2022  |            [AnsibleFATE_1.7.1_release-online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.1_release-online.tar.gz)            |
 |   [AnsibleFATE online 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0)   | 24 Nov 2021  |            [AnsibleFATE_1.7.0_release-online.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/AnsibleFATE_1.7.0_release-online.tar.gz)            |
 
-**Cluster**
+### **Cluster**
 
 多方部署（推荐使用 AnsibleFATE）
 
@@ -62,7 +63,7 @@
 |   [Cluster FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0)   | 24 Nov 2021  |          [fate_cluster_install_1.7.0_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.0_release-c7-u18.tar.gz)           |
 
 
-**Standalone**
+### **Standalone**
 
 单机版（直接部署）
 
@@ -83,7 +84,7 @@
 |   [Standalone FATE 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1)   | 12 Jan 2022  |    [standalone_fate_install_1.7.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.7.1/release/standalone_fate_install_1.7.1_release.tar.gz)    |
 |   [Standalone FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0)   | 24 Nov 2021  |    [standalone_fate_install_1.7.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.7.0/release/standalone_fate_install_1.7.0_release.tar.gz)    |
 
-**Docker Standalone**
+### **Docker Standalone**
 
 单机版（Docker 镜像）
 
@@ -104,7 +105,7 @@
 |   [Docker Standalone FATE 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1)   | 12 Jan 2022  |     [standalone_fate_docker_image_1.7.1_release.tar](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.7.1/release/standalone_fate_docker_image_1.7.1_release.tar)      |
 |   [Docker Standalone FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0)   | 24 Nov 2021  |     [standalone_fate_docker_image_1.7.0_release.tar](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.7.0/release/standalone_fate_docker_image_1.7.0_release.tar)      |
 
-**Python Packages**
+### **Python Packages**
 
 FATE 依赖的第三方库
 
@@ -126,7 +127,7 @@ FATE 依赖的第三方库
 |   [PIP Packages 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0)   | 24 Nov 2021  |            [pip-packages-fate-1.7.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/pip-packages-fate-1.7.0.tar.gz)            |
 
 
-**FATE Install**
+### **FATE Install**
 
 不包含第三方组件的 FATE、FATE-Flow、FATE-Board 和 Eggroll
 
@@ -146,3 +147,29 @@ FATE 依赖的第三方库
 | [FATE 1.7.1.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1.1) | 27 Jan 2022  |          [FATE_install_1.7.1.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.1.1_release.tar.gz)          |
 |   [FATE 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1)   | 12 Jan 2022  |            [FATE_install_1.7.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.1_release.tar.gz)            |
 |   [FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0)   | 24 Nov 2021  |            [FATE_install_1.7.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE_install_1.7.0_release.tar.gz)            |
+
+## LLM部署包
+### **AnsibleFATE Offline**
+多方部署离线版（无需外网）
+
+|                                       Release version                                        | Release date |                                                                                           Download                                                                                           |
+|:--------------------------------------------------------------------------------------------:|:------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| [AnsibleFATE offline LLM 1.1.0](https://github.com/FederatedAI/FATE-LLM/releases/tag/v1.1.0) | 31 May 2023  | [AnsibleFATE_1.11.2_LLM_1.1.0_release_offline.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate-llm/1.1.0/release/AnsibleFATE_1.11.2_LLM_1.1.0_release_offline.tar.gz) |
+
+
+### **Cluster**
+
+多方部署（推荐使用 AnsibleFATE）
+
+|                                    Release version                                    | Release date |                                                                                            Download                                                                                            |
+|:-------------------------------------------------------------------------------------:|:------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| [Cluster FATE LLM 1.1.0](https://github.com/FederatedAI/FATE-LLM/releases/tag/v1.1.0) | 31 May 2023  | [fate_cluster_install_1.11.2_LLM_1.1.0_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate-llm/1.1.0/release/fate_cluster_install_1.11.2_LLM_1.1.0_release.tar.gz) |
+
+
+### *Python Packages**
+
+FATE 依赖的第三方库
+
+|                                      Release version                                       | Release date |                                                                          Download                                                                          |
+|:------------------------------------------------------------------------------------------:|:------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| [PIP Packages FATE LLM 1.1.0](https://github.com/FederatedAI/FATE-LLM/releases/tag/v1.1.0) | 31 May 2023  | [pip_packages_fate_llm_1.1.0.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate-llm/1.1.0/release/pip_packages_fate_llm_1.1.0.tar.gz) |
