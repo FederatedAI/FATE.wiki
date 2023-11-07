@@ -121,6 +121,7 @@ FATE 依赖的第三方库
 
 |                                  Release version                                  | Release date |                                                                     Download                                                                      |
 |:---------------------------------------------------------------------------------:|:------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------:|
+|  [PIP Packages 2.0.0-beta](https://github.com/FederatedAI/FATE/releases/tag/v2.0.0-beta)  | 17 Oct 2023  | [pip_packages_fate_2.0.0-beta.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/2.0.0-beta/release/pip_packages_fate_2.0.0-beta.tar.gz) |
 |  [PIP Packages 1.11.3](https://github.com/FederatedAI/FATE/releases/tag/v1.11.3)  | 12 Sep 2023  | [pip_packages_fate_1.11.3.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.11.3/release/pip_packages_fate_1.11.3.tar.gz) |
 |  [PIP Packages 1.11.2](https://github.com/FederatedAI/FATE/releases/tag/v1.11.2)  | 31 May 2023  | [pip_packages_fate_1.11.2.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.11.2/release/pip_packages_fate_1.11.2.tar.gz) |
 |  [PIP Packages 1.11.1](https://github.com/FederatedAI/FATE/releases/tag/v1.11.1)  | 21 Apr 2023  | [pip_packages_fate_1.11.1.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.11.1/release/pip_packages_fate_1.11.1.tar.gz) |
@@ -144,6 +145,7 @@ FATE 依赖的第三方库
 
 |                              Release version                              | Release date |                                                                        Download                                                                         |
 |:-------------------------------------------------------------------------:|:------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|  [FATE 2.0.0-beta](https://github.com/FederatedAI/FATE/releases/tag/v2.0.0-beta)  | 17 Oct 2023  | [fate_install_2.0.0-beta_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/2.0.0-beta/release/fate_install_2.0.0-beta_release.tar.gz) |
 |  [FATE 1.11.3](https://github.com/FederatedAI/FATE/releases/tag/v1.11.3)  | 12 Sep 2023  | [fate_install_1.11.3_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.11.3/release/fate_install_1.11.3_release.tar.gz) |
 |  [FATE 1.11.2](https://github.com/FederatedAI/FATE/releases/tag/v1.11.2)  | 31 May 2023  | [fate_install_1.11.2_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.11.2/release/fate_install_1.11.2_release.tar.gz) |
 |  [FATE 1.11.1](https://github.com/FederatedAI/FATE/releases/tag/v1.11.1)  | 21 Apr 2023  | [fate_install_1.11.1_release.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.11.1/release/fate_install_1.11.1_release.tar.gz) |
