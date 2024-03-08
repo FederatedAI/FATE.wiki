@@ -74,6 +74,11 @@
 |      [Cluster FATE 1.7.1](https://github.com/FederatedAI/FATE/releases/tag/v1.7.1)      | 12 Jan 2022  |           [fate_cluster_install_1.7.1_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.1_release-c7-u18.tar.gz)           |
 |      [Cluster FATE 1.7.0](https://github.com/FederatedAI/FATE/releases/tag/v1.7.0)      | 24 Nov 2021  |           [fate_cluster_install_1.7.0_release-c7-u18.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate_cluster_install_1.7.0_release-c7-u18.tar.gz)           |
 
+### **FATE on Arm (支持麒麟+飞腾)**
+
+|                                     Release version                                     | Release date |                                                                                      Download                                                                                       |
+|:---------------------------------------------------------------------------------------:|:------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|     [Cluster FATE 1.11.3](https://github.com/FederatedAI/FATE/releases/tag/v1.11.3)     | 08 Mar 2024  |       [fate_cluster_install_1.11.3_release_Kylin_Phytium.tar.gz](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/fate/1.11.3/release/fate_cluster_install_1.11.3_release_Kylin_Phytium.tar.gz)       |
 
 ### **Standalone**
 
